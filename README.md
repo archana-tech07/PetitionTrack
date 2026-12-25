@@ -1,28 +1,72 @@
-# PetitionTrack — DuoSpark
+ PetitionTrack – Smart Government Petition Management System
 
-Django prototype for KKH-41: Petition Upload & Status Tracking.
+ PetitionTrack is a Django-based prototype. It aims to simplify petition submission, tracking, and administrative management through a digital platform.
 
-## Included
-- Petition submission form and automatic unique ID
-- Petition tracking by ID
-- Dashboard of submitted petitions
-- Django Admin to assign officials and update status
-- SQLite database
+ Features
 
-## Run on Windows / VS Code
-1. Extract this ZIP and open the `PetitionTrack` folder in VS Code.
-2. Open **Terminal → New Terminal**.
-3. Run: `py -m venv venv`
-4. Run: `venv\\Scripts\\activate`
-5. Run: `py -m pip install -r requirements.txt`
-6. Run: `py manage.py migrate`
-7. Run: `py manage.py createsuperuser` and follow the prompts.
-8. Run: `py manage.py runserver`
-9. Open `http://127.0.0.1:8000/`
+- Online petition submission form
+- Automatic unique petition ID generation
+- Petition status tracking using the ID
+- Dashboard to view submitted petitions
+- Django Admin panel for petition management
+- Ability to assign officials and update petition status
+- SQLite database integration
+- Responsive user interface
 
-Pages: `/submit/`, `/track/`, `/dashboard/`, `/admin/`.
+ Technology Stack
 
-In Admin, open Petitions to assign an official and change status.
+- Frontend: HTML, CSS
+- Backend: Python, Django
+- Database: SQLite
 
-## Important
-This is a student demo prototype, not a production government system. Use fictional sample data only. Do not enter real citizen or sensitive personal information. Overdue alerts, SMS/email notifications, AI suggestions, and role-specific staff permissions are not implemented yet. Public tracking currently displays basic petition information and needs stronger privacy/access controls before real use. Do not deploy with the development settings unchanged.
+ Project Setup
+
+Requirements
+- Python 3
+- pip
+
+### Installation
+
+1. Clone the repository:
+
+   `git clone https://github.com/archana-tech07/PetitionTrack.git`
+
+2. Open the project folder in VS Code or another code editor.
+
+3. Install the required packages:
+
+   `py -m pip install -r requirements.txt`
+
+4. Apply database migrations:
+
+   `py manage.py migrate`
+
+5. Start the development server:
+
+   `py manage.py runserver`
+
+6. Open the application in your browser:
+
+   `http://127.0.0.1:8000/`
+
+## Admin Panel
+
+Access the Django Admin panel at:
+
+`http://127.0.0.1:8000/admin/`
+
+Create an administrator account using:
+
+`py manage.py createsuperuser`
+
+ Petition Status Workflow
+
+1. Received
+2. Allocated
+3. Under Enquiry
+4. Action Taken
+5. Disposed
+
+Prototype Note
+
+This project is a working prototype developed for demonstration purposes using sample data. Government database integration, automated notifications, and production-level deployment are not included in the current version.
